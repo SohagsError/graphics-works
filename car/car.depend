@@ -1,5 +1,5 @@
 # depslib dependency file v1.0
-1792869366 source:c:\users\dell\downloads\graphics projects\car\main.cpp
+1793165559 source:c:\users\dell\downloads\graphics projects\car\main.cpp
 	<windows.h>
 	<GL/glut.h>
 	<math.h>
